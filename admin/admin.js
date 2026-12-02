@@ -3,7 +3,7 @@
 (function () {
   const cfg = window.BODA;
   const API = cfg.supabaseUrl, KEY = cfg.supabaseKey;
-  const DOMINIO = '@bodapilaryluis.com';
+  const DOMINIO = cfg.loginDominio || '@bodapilaryluis.com';
   const $ = id => document.getElementById(id);
   const AL = window.ALERGIAS, ALI = window.ALERGIA;
   const PARADAS = {}; // se rellena con las paradas de cada boda
